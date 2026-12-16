@@ -1,10 +1,7 @@
-import React from 'react';
+
 import './Navbar.css';
 import logo from '/assets/logo.png'
-
-function logonav(){
-  return <img src={logo} alt='logo' />
-}
+import { Link } from 'react-router-dom';
 
 
 const Navbar = () => {
@@ -26,7 +23,7 @@ const Navbar = () => {
         <a href="/cheat-sheets">Cheat Sheets</a>
       </li>
       <li>
-        <a href="/about">About</a>
+        <Link to="/about">About</Link>
       </li>
     </ul>
   </div>
