@@ -1,7 +1,8 @@
 import './App.css';
-import Navbar from './components/Navbar.js';
 import { Routes, Route } from 'react-router-dom';
-import About from './about';
+import Navbar from './components/Navbar';
+import Home from './pages/Home';
+import About from './pages/About';
 
 function App() {
   return (
@@ -10,21 +11,7 @@ function App() {
       <Navbar />
 
       <Routes>
-        {/* Home page content */}
-        <Route
-          path="/"
-          element={
-            <>
-              <h1 className="main_q">What would you like to Learn?</h1>
-              <p>
-                Pick a Python concept, data structure, or algorithm. LearnPy
-                writes a short lesson and links you to related topics.
-              </p>
-            </>
-          }
-        />
-
-        {/* About page */}
+        <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
       </Routes>
     </div>
